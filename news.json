@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-10T08:52:31.961Z",
+  "updatedAt": "2026-12-11T05:57:07.495Z",
   "stories": [
     {
       "category": "LOCAL",
       "className": "local",
-      "title": "B.C. mass shooter displayed ‘threat enhancers’ used by FBI: court filing",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZUtaTHVGZVlHb0s2R2dvYktwSk5WeVlaWDlsY05heGtrcUdNZ3FxRExHejd0ZTJWRDh5VnRYNVk2UHltamN4SnExRzJEa1A3RlRhNFk5RllLcklvMlFIZmMyakRQT0NobUx2RVUweUk1bDN1dDktSm9fVWwtVkJ4YkZ1SkQ2bEJ2NFRIUjR3a2RMS3hXdVE3X0R6dFJJRDNWZE9LZWk5SGFCZEpYY29QNHR1SDZqMU1ld0FrRnVnVUg?oc=5",
-      "source": "CityNews Vancouver",
-      "publishedAt": "Wed, 09 Dec 2026 13:53:15 GMT"
+      "title": "Metro Vancouver transit services resume after bomb threat forced widespread shutdown",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3BJNWdfQkh4dEJYMGZWeG16QTNLRE56RzVQaFdyakVfWlZkZmplNjhGQ1hDbURVcFBJTWlUOVpRa0FpWlBPandrOFZONm03OTRXUnU4WUU1TTFGeU9SWE1pUXk5NlBpZ19yQUhISDZvRTlzRFpMZ25jaFpKWTlzUUxpMmE5MTRsTldtSFhoaTVfcDd4YWhjN3ZOWDVMem94THBhbHh0aXVpZWV4RWJqQ0w5UQ?oc=5",
+      "source": "CBC",
+      "publishedAt": "Tue, 08 Dec 2026 02:51:35 GMT"
     },
     {
       "category": "AI",
       "className": "ai",
-      "title": "Canva Reboots AI Strategy With New Creative Assistant Cora",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3JnVE50cHlCdV9Fay1YMVMydmtkaHVnbjBqdy1KTFBWU29RNHpjRGpOVTlGWGkxT0hBOVhVY0VqVnlSdE9MSXRyUXRnenpUZld2Q0o3dzkwLXl1T3dqZnZSb2twV1hFbWNwVTE0OF82VF9GQTd1dkxfRVB5MXVUR05fMGRoaWJWckVBbjVMMFQ5TWlMRFRMVUg0QzJCdVJUakRNOWxHRkpnZm9iVVdlTnFMTDVoblU?oc=5",
-      "source": "PYMNTS.com",
-      "publishedAt": "Wed, 09 Dec 2026 00:34:11 GMT"
+      "title": "How Artificial Intelligence Is Transforming Modern Video Creation",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNDE3SUtvUmFhMGhjYkJaUW9Jb2U5LW8tX3g5eVVIcjZqU19Cekx0RWpBTTlhNGhfSF9tcWplUGp3cllEZ0lDVHRqVEdTNjRGdXNrQTdQTjFWS00yLVhDd3NvMzVhZk5jRmxGV2wxSWNRd2s3M2Y5R2tOckM5Y25Eck1zSlZfaldSaXBNblRtT1B6MFN5WGc?oc=5",
+      "source": "remio",
+      "publishedAt": "Thu, 10 Dec 2026 11:56:51 GMT"
     },
     {
       "category": "ANIMATION",
@@ -36,10 +36,10 @@
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "Minister Anand launches North Star: Canada’s Foreign Policy to strengthen Canadian strategic autonomy and national resilience",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORXlfMWtWQWdxZm9iamFHNXZWQURiU1hLODlTR1hwLXJIRUl5VTVyaXhMVGRGaVZKc0JyYVlrRTB5MU1qa3dJYjVUXzhGVXNWcE9Ha3BUeEVFLW1hNENhSy1fUUZVLVZESi05cDlUUnNZdnhTYUxrbHFVYzd1T1RMc21ZOVdxZm1mMFRScm1remtrX0NMLUtCQm5WazFFWVVEbVRWakwyUGkyNVlmdDVmb0tYdEVSTURYRFlnYmlZdG5FRGp3QlVxOHEwYXhXRXZfZ04yRjZKQmNLdFAzTGVkQW1HN2E1UnEzODE3Z3ZzRkdZYmpTMTYwWkhLM3VLRjNXWHp3eXZOS0pkRVktZEE?oc=5",
-      "source": "Canada.ca",
-      "publishedAt": "Wed, 09 Dec 2026 14:02:47 GMT"
+      "title": "Canada enters the foreign spy game with secret overseas service",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdUZOM3Y2Y3oxT3FMMTNGeTA5V2FrSm5oWllZVzREM2ZBQ1I3TG9SUTZOS1k2cVRES0d5Q3J5a3ZMLUFfYkU2RnVKbURaYU16MFRJZU1pNWIwZS1nUTNHVi16bE1PNWpSb2dTZkN5dVo5QTNnRkZHN0d0UXRTaDZrS1ltTk0?oc=5",
+      "source": "CBC",
+      "publishedAt": "Thu, 10 Dec 2026 22:13:54 GMT"
     }
   ]
 }
