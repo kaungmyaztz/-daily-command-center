@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T09:13:00.773Z",
+  "updatedAt": "2026-12-16T21:11:29.248Z",
   "stories": [
     {
       "category": "LOCAL",
       "className": "local",
-      "title": "Second quake, magnitude 4.3, strikes in waters off B.C.'s coast within days",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNTJCLWwtTUI0ZU1WazQxVHBjYy1WTDVPOC1kdG1nNGM0RjhaM1FDRDdvX056SlZTLTFiNjROMmZqQUNTMTlyWVJyemVINW92bUNGbmdGTkN0MWhiTjE3Ylhab3FzU0c0OWN4MkFJdkJJN2tlVlgyR3QzOGd6T0czeERQU2dTQ0V5Ukp2OF9scEVmM1Bxd0FkYXQyQWxHb05XVXYwS3hYTUg0Yk5YR1pYZQ?oc=5",
+      "title": "'A devastating setback': B.C. sawmill shuts down 2 weeks after restarting",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWjVOa3RpR05PMHY0ZktmRHVTTVBIOHpXY09YSlV4RDBEbWZVcXVUdXFrSkRJZ3ZTTGNDenJoTFBmSk1xVzN5MG5fa0xVbTg4TS1GTU8xQU9fb2hxQkhHTWpmMzQzd212WHVuWTQycmVyTWt6eVE0WUxzX1JLOW5nMm5VdFhqalctT2pjWHVnNVpLYVAwRENiYVpucEpha1hZTkRtX3gwS0ZhNTZaaG9F?oc=5",
       "source": "CTV News",
-      "publishedAt": "Tue, 15 Dec 2026 17:11:35 GMT"
+      "publishedAt": "Wed, 16 Dec 2026 02:40:00 GMT"
     },
     {
       "category": "AI",
@@ -16,6 +16,14 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdWpiY3pzYkZiUnY5QWZZeUc2cEJscEl0NDF6MFFuUjdaWVZDUVVuVC1peTg5SWJ4NVZHWDJJWGR6RXd2OFN6dEdpTlZHbkYybExfWDQtaXZoX3dkYWttdXk2ejZGS0F0TFRTNXVhZlQ5SmdHdGJqcnhWMFBnc3owSjdHejRrdjFEZlRlMGk3eEwxUGVPNVJaWDZONkh4d2NJNGFnTklXb3JzZENJd296bTZZQU9MNTg2eDBPMGozZjJKaUFveEdXNC15R1jSAdMBQVVfeXFMTnppdXJMSnhmNDJRUHdYanhBdEtSbGRTa1U4WkE1R0hfZGlSWklORUwwMTVkUTdQTzVCR3B3b2FpNHYxLTlWVDQ0alF2TVdUQ0xoRlMwMm1kTDAzQUd3OVhldDVRUlI3b3B2LW9CbWJ0U3ZNd25mRGpMdjVEc0RrUXFYbnpNcHQ3b0ZTVUdRZzJETHBWdXkwbXoxMGxEUWM3eEpUcHRzN3p3WThEV2s1TWNjdVFHdXMxeVdOM3ZsYUNsaWdWbHk5ellrc0NHUXBveGpMOA?oc=5",
       "source": "The Hindu",
       "publishedAt": "Wed, 16 Dec 2026 02:00:00 GMT"
+    },
+    {
+      "category": "ANIMATION",
+      "className": "anim",
+      "title": "AWN Studio Jobs Roundup, December 14: 28 Animation and VFX Openings Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPb3YtNFRaaG1DTDFLVGFOUkFZaHRrVTJOdVFOMk9BaHBRcXF6SDRTM0FpMkFaRk9wdU9MRW1ack41THVpZFdMOFBNQVhpelU3enNBY1ZDbzc0enYxWEZ5eFpLaUtORGxpMXd1Y2tvQTQ4OUhLYmp6Rm9fVnU5TEhWNHNEZklscHUzUUNtTjROY1BVbjdKcjRPUTMwaDBia2loZXc?oc=5",
+      "source": "Animation World Network",
+      "publishedAt": "Mon, 14 Dec 2026 14:32:19 GMT"
     },
     {
       "category": "GADGET",
@@ -28,10 +36,10 @@
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "Canada's enemies are escalating cyberattacks with AI, posing a national security threat: report",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84Y2tybnNxMk5IU2txN3IybGxhMXZWR0kyR1pVSmRuY3ViaHZpZ2FJRFNRU1lkak1teVBYTDBwTzdRU3RiT1FJamNaM3V2aDVpeXVpOVZNZS1BY0o4RWVRVXBUZGpkd0o5eF8zVS1mN01ydkE?oc=5",
+      "title": "Canada's health-care system unprepared for major war, think-tank warns",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkNxT3NGUlI0ek4zRTFJWVJuVHhuTmdqWVAtZDN1MVpvRmVkaTg1MkwyZnRtU2xJT0t3QTUtYjRMVFNWem5seU1xRUtlcG5JLThUT3BDRGNSc3ZpZFZEaG1qMVFZSnllY09GNzQzd3EtN1BMdTI5ellNSUhkYWJDNWV2czc?oc=5",
       "source": "CBC",
-      "publishedAt": "Tue, 15 Dec 2026 23:39:56 GMT"
+      "publishedAt": "Wed, 16 Dec 2026 11:04:14 GMT"
     }
   ]
 }
