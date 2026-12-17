@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T15:10:08.341Z",
+  "updatedAt": "2026-12-17T20:37:06.118Z",
   "stories": [
     {
       "category": "LOCAL",
       "className": "local",
-      "title": "Woman killed in Vancouver crash was passenger, not pedestrian, IIO says",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWdGOHlVUW5tWTF3aUhMWDhET0plbG1INTVCMXBnX0QwSTdpcm14MmVLRThidVNLNjlEZkh1aWU0NUI4NWdIUTlCVFlZdUNyeXlpeFhieWtiVWpRYWFFUVZGV2JGelhzT2psa19TaUtmYnQxblB4WURLLTl2cUdjT0tVNXJoYmZoWTlzQ1pYOGliNnBvcnJpZkc3ZkZtc2JDWDFqcHE2cVd4YXVuMXo4b0VvZ2hoc2hYcWNn?oc=5",
+      "title": "Another B.C. college has certification cancelled amid investigation",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFp6S2c2b2RuWk9sLVZvN0VHVGZmWVNPTHJxU09kNlZ6MjFtTWNDbmIzaVhKQXRVd1JpM1VXa2dwLVlCZE5TTkctVHJNMENIS01LbGU3Yl9vdERUa0NRSmhzUHdOWHdEVnJ6YXdTdjlYLUY4WVgwTWhkQTUzR3BNdkpYc04weTIzT255bWpMek1kRzZ5bGNYRzhrM1Z6X0pSTHdrWXEwenBGNVBR?oc=5",
       "source": "CityNews Vancouver",
-      "publishedAt": "Wed, 16 Dec 2026 20:36:45 GMT"
+      "publishedAt": "Thu, 17 Dec 2026 19:02:55 GMT"
     },
     {
       "category": "AI",
       "className": "ai",
-      "title": "Better together: Human-AI teams combine the best of both in creative task",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM1pjQ1BDaDhhSmp6aGd1cl9ldEdFZWJfTUNqMXhGa20tYUhmQ0NnODZraU10Z3VESFNsbG1jeVVwRE84UkJwSkNOVFJ4VTVWanpXSnhVdzJUTXFDbkMtMHg1UERaaFJnRFVEbC0tNnRrMTRCQVBoeGZ6cXJPSFBMX3pHUkV0bnZaUjhDc2dtU0llR0JzSDFVWWwtV01Wa0t5VVRIQUh3?oc=5",
-      "source": "Cornell Chronicle",
-      "publishedAt": "Wed, 09 Dec 2026 15:09:34 GMT"
+      "title": "Folding artificial intelligence into the world of creativity at the University of Houston",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Y1VnMUJlakxuN0lJd1ZOV1ozY2ZDUHpnbFhDbEZuaFVSZkNDMmpKWTJpbGhla0dTNFVDWkZSb2RybXhnQkxsSVdsa1cwQmlGVnh6a1pENVlLSXdw?oc=5",
+      "source": "EurekAlert!",
+      "publishedAt": "Mon, 14 Dec 2026 23:34:07 GMT"
     },
     {
       "category": "ANIMATION",
@@ -32,14 +32,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03U25yYzAyeDRqTmZMRFZQOFJaaXlVQ2trSkxxa2RPMlBsS2lOWkFENnNIdFRUaTVKa0V1NDhHdk9OSHhHcV93VlR4TjBCYk15cmZscDhn?oc=5",
       "source": "Mashable",
       "publishedAt": "Sat, 12 Dec 2026 18:46:36 GMT"
-    },
-    {
-      "category": "CANADA",
-      "className": "ca",
-      "title": "Canada's health-care system unprepared for major war, think-tank warns",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkNxT3NGUlI0ek4zRTFJWVJuVHhuTmdqWVAtZDN1MVpvRmVkaTg1MkwyZnRtU2xJT0t3QTUtYjRMVFNWem5seU1xRUtlcG5JLThUT3BDRGNSc3ZpZFZEaG1qMVFZSnllY09GNzQzd3EtN1BMdTI5ellNSUhkYWJDNWV2czc?oc=5",
-      "source": "CBC",
-      "publishedAt": "Thu, 17 Dec 2026 00:30:12 GMT"
     }
   ]
 }
