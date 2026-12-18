@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:37:06.118Z",
+  "updatedAt": "2026-12-18T05:33:38.224Z",
   "stories": [
     {
       "category": "LOCAL",
@@ -32,6 +32,14 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03U25yYzAyeDRqTmZMRFZQOFJaaXlVQ2trSkxxa2RPMlBsS2lOWkFENnNIdFRUaTVKa0V1NDhHdk9OSHhHcV93VlR4TjBCYk15cmZscDhn?oc=5",
       "source": "Mashable",
       "publishedAt": "Sat, 12 Dec 2026 18:46:36 GMT"
+    },
+    {
+      "category": "CANADA",
+      "className": "ca",
+      "title": "Government of Canada to announce federal investment to help Alberta entrepreneurs and businesses advance innovation and overcome global market challenges",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNX2FtNjZQWW1jT3VyLWZaZWEyTjRtM1VhZDZqcy1pd2tELXVHQUJrRE5hN1BHRnhvQTJYckhZQms0ZHNKYkc1dGlJcUpTVkg0MVBvSi1RcFNKX05vWXU0Zkw3dHg4V3hFMHpERUlfWnNLNTlFeDlTTnA5dkFSbWNoR0J4VDZwdFpaZTdBV3hPdGE0VFhTUHZCbXJZX0FOcmFFTFJPd1VMTVFPRFpydWxyTVFwdXRJR25NbndHaFNFRjg3ejZNVDB5dVZTYXktQ01Jd1FSS2RFUFREaWl6UF9Fd2xMZlJYWGVGT1pLTDJoMGMtelZoZ3hiZkxKVUsxRFBTU1JDTnVpTW1PbjJCc24yM0JXc2RwUThjcF9BRElrSHlKZTRZbDN0VW9iZWdDdFAxZEFjRUVIblRlSkMyUTd3Tnd3?oc=5",
+      "source": "Canada.ca",
+      "publishedAt": "Thu, 17 Dec 2026 16:08:49 GMT"
     }
   ]
 }
