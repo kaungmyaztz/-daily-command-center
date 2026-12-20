@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:09:03.174Z",
+  "updatedAt": "2026-12-20T05:15:03.317Z",
   "stories": [
     {
       "category": "LOCAL",
@@ -26,20 +26,12 @@
       "publishedAt": "Mon, 14 Dec 2026 14:32:19 GMT"
     },
     {
-      "category": "GADGET",
-      "className": "tech",
-      "title": "The 40 best gadgets of 2026: TVs, smart glasses, laptops, AI wearables, and one duck robot",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03U25yYzAyeDRqTmZMRFZQOFJaaXlVQ2trSkxxa2RPMlBsS2lOWkFENnNIdFRUaTVKa0V1NDhHdk9OSHhHcV93VlR4TjBCYk15cmZscDhn?oc=5",
-      "source": "Mashable",
-      "publishedAt": "Sat, 12 Dec 2026 18:46:36 GMT"
-    },
-    {
       "category": "CANADA",
       "className": "ca",
-      "title": "Defence Team News - December 15, 2026",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYTRHbU1xVHJfME90RHlxU25Vc2RNOHE4S0VZOG1LSFp4d3Z6OWNSUVhuUWJaSzJoTzNGQllMRGNBNW5ibjVFby0zYTQwMmR3LVJQdkl0M2EtM0ZqcFZxeVNjYU04TnZHdEZ3WWczOFdyUklpYzcxUTJjcWhqMFh2blVsSTNXWlh4Q1pMRUQyQlVaTU5tbkxad0E0VQ?oc=5",
-      "source": "Canada.ca",
-      "publishedAt": "Wed, 16 Dec 2026 02:43:33 GMT"
+      "title": "Canada's enemies are escalating cyberattacks with AI, posing a national security threat: report",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84Y2tybnNxMk5IU2txN3IybGxhMXZWR0kyR1pVSmRuY3ViaHZpZ2FJRFNRU1lkak1teVBYTDBwTzdRU3RiT1FJamNaM3V2aDVpeXVpOVZNZS1BY0o4RWVRVXBUZGpkd0o5eF8zVS1mN01ydkE?oc=5",
+      "source": "CBC",
+      "publishedAt": "Tue, 15 Dec 2026 23:39:56 GMT"
     }
   ]
 }
