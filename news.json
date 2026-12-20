@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:15:03.317Z",
+  "updatedAt": "2026-12-20T14:37:26.754Z",
   "stories": [
     {
       "category": "LOCAL",
@@ -26,12 +26,20 @@
       "publishedAt": "Mon, 14 Dec 2026 14:32:19 GMT"
     },
     {
+      "category": "GADGET",
+      "className": "tech",
+      "title": "These 10 AI Tech Gadgets Feel Like the Future and Make a Perfect Gift",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd21kLWt0b3hWNzFxd3hZMFlqVmo0U0tQWHlTazJDZ1FpR3Vxb3hCQVliekQ1RlZNSXVRa0RTV1pVeWtHWlh4cTl5aGFuck1jak1KNTZ3bXZGQ2ZIYXc1bnZwUzE4QkNJRUdTMUFnVS1kdnZFYjE4S0pPbThOZHJsWG9wVm1LVkxreTQxOHFDX1gwRS1QcUxYR254dVlrUV9PejdjNUtGdUIxLVBMMi1FNzZKTkFYUlNNSlE?oc=5",
+      "source": "Entrepreneur",
+      "publishedAt": "Mon, 14 Dec 2026 16:57:18 GMT"
+    },
+    {
       "category": "CANADA",
       "className": "ca",
-      "title": "Canada's enemies are escalating cyberattacks with AI, posing a national security threat: report",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE84Y2tybnNxMk5IU2txN3IybGxhMXZWR0kyR1pVSmRuY3ViaHZpZ2FJRFNRU1lkak1teVBYTDBwTzdRU3RiT1FJamNaM3V2aDVpeXVpOVZNZS1BY0o4RWVRVXBUZGpkd0o5eF8zVS1mN01ydkE?oc=5",
-      "source": "CBC",
-      "publishedAt": "Tue, 15 Dec 2026 23:39:56 GMT"
+      "title": "Global National: Dec. 19",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55S0RyVUx5dlJTVnNmWVROVkRwN3NTeFpwVGhNLUdpRXNaSlJsUl9CWjd6UURHS3JrY1NlUnRZTmdBdFVBNm5uLW80Tm1FZHJFZUVRaTZ4d1RNTVA0eHBOdmRodGlSdnZUSEhPYk14LTQ?oc=5",
+      "source": "Global News",
+      "publishedAt": "Sun, 20 Dec 2026 00:41:35 GMT"
     }
   ]
 }
