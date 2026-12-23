@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-23T00:32:13.678Z",
+  "updatedAt": "2026-12-23T11:36:11.968Z",
   "stories": [
+    {
+      "category": "LOCAL",
+      "className": "local",
+      "title": "B.C. drought, wildfires to flooding make 2026 Top 10 in Canadian weather stories",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOGtqeXNMMlNtSzBCMUY1ck95SGVWelpsUFFUY3VQZU1saFUwS2ttMnh3enVRb3ZNX2lMM1RkeFlWUFRIXzIzZ19rTVRNcUpwTU1RdHp5VHNlTG10TnZybTBzQzhTeTAyWkdJZ3Q4MThlMUpzU0ZTWVJvM3pieXFyZEpDaDF5ZGRmdHBObDN1TXBIemM1dFZOMl9YV0RubHFTQUw3b2lPajhOT2JVS0ltYkR6QnktbzJGT0E?oc=5",
+      "source": "Nanaimo News Bulletin",
+      "publishedAt": "Tue, 22 Dec 2026 18:10:17 GMT"
+    },
     {
       "category": "AI",
       "className": "ai",
@@ -28,10 +36,10 @@
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "Another U.S. tariff increase is looming for Jan. 1 for Canada",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5TMWZYeWsyYTlXOFlNQ1FIX0hoTG9hUWFsckdtWm5aMDNyVmJ4a2dkRGUxalFOcTVRQ3V5WG8wdXFxV1I3UUpNcWNSbEZyaFVsRWxEd2lCMnpnODE0OGNiUDhWaE9aY0xtWlZVUzVTVU8?oc=5",
-      "source": "Global News",
-      "publishedAt": "Tue, 22 Dec 2026 18:18:46 GMT"
+      "title": "Still not sure how to prepare for a cyberattack? Your questions, answered",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWUJDWlA2NWJDa2cwMkJpbDFoQkJLRzl5SERxWGRUaWdHc2JDMWdhWHF3MGM1YWJVa2VJODExYVRRS0lRWTZrM0FuMHM2djFwdGpoTmZGNlIyWTlqTzFTc3FPTE15Q18wNHFBWEtQVW9kTHNmOXVJZWZ4c0ZmSmc3NQ?oc=5",
+      "source": "CBC",
+      "publishedAt": "Wed, 23 Dec 2026 06:02:22 GMT"
     }
   ]
 }
