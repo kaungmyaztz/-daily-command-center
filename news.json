@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:56:57.859Z",
+  "updatedAt": "2026-12-27T20:43:52.084Z",
   "stories": [
     {
       "category": "LOCAL",
@@ -12,10 +12,10 @@
     {
       "category": "AI",
       "className": "ai",
-      "title": "When creativity met artificial intelligence",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlaGdSdXVDa3ZPMjhyNEd4dzBPamVqanJOenoyanRuYzBMdVJoRTJMQ0JYRnczRm1xY015aXpPVzdrc0tjMnVSX0UwZU9nb2ZMdlB6QnlJZVBGamZ1bUZ6Zy15RVVmWkc4VmFLNGltOWlhaDhrR3V1cnREMkNqNFU?oc=5",
-      "source": "Meer | English edition",
-      "publishedAt": "Fri, 25 Dec 2026 09:02:34 GMT"
+      "title": "AI Empowers Creativity and Creates Work",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LdkZPUTZlMFN4UE56R0FDV0tQaHN3bmt0TWc5SFhlcVFIVUlPT0s2LTNEMFVFTTJLMGNQLTN0RjMzdG5jeUdRRFE5Q2gtZVRLb0tNTTYyY1JlcFlRTko2QzFLeTdrSGhGbU9aMVA2ZVlLcFlfV3l4NlZYQQ?oc=5",
+      "source": "Walter Bradley Center for Natural and Artificial Intelligence",
+      "publishedAt": "Tue, 27 Oct 2026 07:00:00 GMT"
     },
     {
       "category": "ANIMATION",
@@ -36,10 +36,10 @@
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "World Juniors Preview: Canada vs. Switzerland",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nUnRqVUN2MzVxdGZqSHhlcWZRUG5wX1huVUR6a2FLejUxY2RYZTZzbHdsdmo1c2Zyak5fajRMcUhscVkxMlUzMHBYLUlIR2RaMHZUbURNZV9mbTV3bDlmTkFlWnZMVVZkQ0NKODNQOEVNTzlpQkktdF9B?oc=5",
-      "source": "Hockey Canada",
-      "publishedAt": "Sat, 26 Dec 2026 18:56:25 GMT"
+      "title": "A wake-up call for Canadians, from NY Times columnist Bret Stephens",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzE1T1lPR3dENHJ5ZkN2WFRzcGNGcXFhczdHcjVXTTluNzdvdTMyTEo0TGl4Q2xLVHpjY3NENktqc2k2aW0zNXRlRENPMFgtRm42ME5WVk8zQU1IN1VkODhsR250bjg0SXRXT2p0NHozek15SkRwQlc4elB6R19nUjZxWkVWWExQOFRwMW5BWk5Ob0U1bE5xcjM2UVlYNUFtbzNzY19ScVR5eWdjZEo4aUJQNl9CdlN0YU16c21FUQ?oc=5",
+      "source": "National Post",
+      "publishedAt": "Sun, 27 Dec 2026 14:16:12 GMT"
     }
   ]
 }
