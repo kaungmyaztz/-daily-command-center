@@ -1,29 +1,13 @@
 {
-  "updatedAt": "2026-12-28T19:11:56.204Z",
+  "updatedAt": "2026-12-29T03:01:53.083Z",
   "stories": [
-    {
-      "category": "LOCAL",
-      "className": "local",
-      "title": "THE B.C. ELECTION – Slowing Resource Development?",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aWEU5YVZjN2lUbmQwYi1oLWxfODczQk41RjFiaU4wVF8tZjVxUzJmVWRSTklTTk82WUE1MC1TeGczOHpjZms5Uzk4ZldKSEZEXzMwd2pIa1J0a2FaVHgyOVBJZFRVUzcyWmcyS1BHVXpkTW1KMG92NEZmNA?oc=5",
-      "source": "EnergyNow",
-      "publishedAt": "Mon, 28 Dec 2026 11:57:48 GMT"
-    },
     {
       "category": "AI",
       "className": "ai",
-      "title": "Cochrane announces selected AI tools for innovative platform study",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcWd1Uy1WQlFieGQ3c0t2ZVNXcmJ0V25BR1JfcmowWVplTTN0VWQ1eXZqcjhLNnloeWpianFkZS0yRm1hYXRvVmNUSFpKTUUxYU1UMWJrZUFBaXlrcFNXU0ZfVm1weUpTdDZVaVRxclYwakxZcHlUcHhDd0dJQ3FhQllVb29sVWw1dm0tMzVDOWV1U2dBMlB4VFBqRzhNUjRUeWY4?oc=5",
-      "source": "Cochrane Collaboration",
-      "publishedAt": "Tue, 17 Mar 2026 07:00:00 GMT"
-    },
-    {
-      "category": "ANIMATION",
-      "className": "anim",
-      "title": "AWN Studio Jobs Roundup, December 28: 7 Animation and VFX Openings Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTNCUkV5TERZZ2tNZ0JlMjdDbUx6UldJTVRROHpyaWZzRHRGYko4aXBWRXAtd0lkS1hxWUUyX2JRWkQzNU83eXJNWktFUV83ZnhnTUtCaUFpYjJ6N2doTGhzZkI2U0h1aDVsNWZmNjJwVV9Fb3gwTFI4eEd0UW5UV0xvb3BrQUZabGluZVhSeDRiNmJESzBweEFGUlBXZjZs?oc=5",
-      "source": "Animation World Network",
-      "publishedAt": "Mon, 28 Dec 2026 14:43:34 GMT"
+      "title": "Folding artificial intelligence into the world of creativity at the University of Houston",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Y1VnMUJlakxuN0lJd1ZOV1ozY2ZDUHpnbFhDbEZuaFVSZkNDMmpKWTJpbGhla0dTNFVDWkZSb2RybXhnQkxsSVdsa1cwQmlGVnh6a1pENVlLSXdw?oc=5",
+      "source": "EurekAlert!",
+      "publishedAt": "Mon, 14 Dec 2026 23:34:07 GMT"
     },
     {
       "category": "GADGET",
@@ -36,10 +20,10 @@
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "World Juniors Preview: Canada vs. Latvia",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3MDJWek4yZktTMHljOFFMQUxmeWxna3Y4OHRqRnpIc282UXlNMy1LUExHekp5My15bS0tV2V3Z1gyRjZnTk5JcWgxc092XzRHcjFtbEp6TmtuZjdDSGM5VFlhSjdXWTlmUkxFTkhiU0wzT19tRjRXc1JB?oc=5",
-      "source": "Hockey Canada",
-      "publishedAt": "Mon, 28 Dec 2026 17:31:55 GMT"
+      "title": "BoC’s Macklem ‘more comfortable’ with current rates as inflation cools",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDQ3dWlMX2RWbTh6UkY3cHUxM0UweVdTRzE3U3czendJYnRQdmZIM043clY2VWh4dVBpV0V4S3JtMTQ4U1lhSFM3Wm5jYXpXaGV5LWs5S21tbWFkam9zMk04UWIzV2dlaGV3aE9jVkZKakVBQTExazRlOU1RcW9HY2JPcU1zSFRDMEZDQWE5Zjc?oc=5",
+      "source": "Global News",
+      "publishedAt": "Mon, 28 Dec 2026 23:12:00 GMT"
     }
   ]
 }
