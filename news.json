@@ -1,29 +1,37 @@
 {
-  "updatedAt": "2026-12-29T03:01:53.083Z",
+  "updatedAt": "2026-12-29T22:15:05.599Z",
   "stories": [
+    {
+      "category": "LOCAL",
+      "className": "local",
+      "title": "B.C. government defends student loan freeze, citing $30M lost to fraud last year",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0JBU1dmam16MkZqWVpLZldxbzBrOWlUMlYxTkFlMEJpNGRpN1JhbUF0SG5IeUxJX1lpdnVpd0hEN0Nia2M5YVBzN3NyX0dCSEJZNXBzS0IzZkNhYU1DY3c3WVhEbWgtWE5UU2p6MzFiZXlEWkQ4bDlIZ3ctN0toNEhGM3ozTURkaGxUMUtndF9NN09UdVNBNHlVTVpNMFlvVGc?oc=5",
+      "source": "CityNews Vancouver",
+      "publishedAt": "Tue, 29 Dec 2026 17:23:55 GMT"
+    },
     {
       "category": "AI",
       "className": "ai",
-      "title": "Folding artificial intelligence into the world of creativity at the University of Houston",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Y1VnMUJlakxuN0lJd1ZOV1ozY2ZDUHpnbFhDbEZuaFVSZkNDMmpKWTJpbGhla0dTNFVDWkZSb2RybXhnQkxsSVdsa1cwQmlGVnh6a1pENVlLSXdw?oc=5",
-      "source": "EurekAlert!",
-      "publishedAt": "Mon, 14 Dec 2026 23:34:07 GMT"
+      "title": "Artificial intelligence in pharma marketing: Powerful new tool, or an existential threat?",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
+      "source": "Fierce Pharma",
+      "publishedAt": "Tue, 29 Dec 2026 13:00:00 GMT"
     },
     {
       "category": "GADGET",
       "className": "tech",
-      "title": "Dutch Court Orders Meta to Pull Smart Glasses From Sale in the Netherlands",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPS3VKR0FybWR0TlhPWXlrdUZMUThRblB0a2hkNVBtaWM1c3o2WWtVZFIzU29TR3p5bWFHUHhJek5KMk9QNGRoZnNDMmtaTTBBRDZxdXNwU1hVbE5XODFTNkQ1eDVBWnNQUnpDRlBMSjJIQVN5VC1pRUtON0xvYzQ0TXd1dnlfOGY3ckFTRG1pYWtHN25BQzY4NlBWMTNTeHQtVm50WldB?oc=5",
-      "source": "Gadget Review",
-      "publishedAt": "Thu, 24 Dec 2026 15:59:29 GMT"
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tY2hNa2NveGFZX2tOVnNFSUtNRUJSS3dlVlZBWEVFMDI5eDlOemdjWk5TVWJqV0pvTkRLQXFsOFNFVGNRQnhIZzF3MFBWbW15NHBJN3lpTFJZME0?oc=5",
+      "source": "BBC",
+      "publishedAt": "Tue, 29 Dec 2026 01:44:59 GMT"
     },
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "BoC’s Macklem ‘more comfortable’ with current rates as inflation cools",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNDQ3dWlMX2RWbTh6UkY3cHUxM0UweVdTRzE3U3czendJYnRQdmZIM043clY2VWh4dVBpV0V4S3JtMTQ4U1lhSFM3Wm5jYXpXaGV5LWs5S21tbWFkam9zMk04UWIzV2dlaGV3aE9jVkZKakVBQTExazRlOU1RcW9HY2JPcU1zSFRDMEZDQWE5Zjc?oc=5",
+      "title": "‘Avoid all travel’ to Cuba, Canada urges after U.S. strikes",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iSG80UTVWVUUtS01rVndmT1NBSEREUF9TTHk1aC1qOElkYWFQOTFrZ2ZmWFFoVVc1Q2VGSTBNVEdFYTd2VE5oM29GZnRBQUxDcE1uMkNKNDBFdmhsMXBDNW8weElpaHd0Rm5JNGFCY3lIZTlyWnZQaA?oc=5",
       "source": "Global News",
-      "publishedAt": "Mon, 28 Dec 2026 23:12:00 GMT"
+      "publishedAt": "Tue, 29 Dec 2026 15:50:06 GMT"
     }
   ]
 }
