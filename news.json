@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T22:15:05.599Z",
+  "updatedAt": "2026-12-30T06:44:52.388Z",
   "stories": [
     {
       "category": "LOCAL",
       "className": "local",
-      "title": "B.C. government defends student loan freeze, citing $30M lost to fraud last year",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0JBU1dmam16MkZqWVpLZldxbzBrOWlUMlYxTkFlMEJpNGRpN1JhbUF0SG5IeUxJX1lpdnVpd0hEN0Nia2M5YVBzN3NyX0dCSEJZNXBzS0IzZkNhYU1DY3c3WVhEbWgtWE5UU2p6MzFiZXlEWkQ4bDlIZ3ctN0toNEhGM3ozTURkaGxUMUtndF9NN09UdVNBNHlVTVpNMFlvVGc?oc=5",
-      "source": "CityNews Vancouver",
-      "publishedAt": "Tue, 29 Dec 2026 17:23:55 GMT"
+      "title": "Vancouver Island, parts of southern B.C. under wind and coastal flooding warnings",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc3lBWU4tQ0lIZWJDV3hLSnJsR3BSQktnbE9FNlIzY25CY0F3eTFNUGZTbFowOXBmZmJlV0ZLWF9aUWVyWVlidUZJTVAzSEdzYzBSUUVZUXEtRGhueVFwMUlDQ2tvc3JaNFVSbHVZWDM1eVhLQ2Nka1pudjlPeGVmMEM1UDdDR0MxeUdEMlQwOUJYbS1KY1JWRjdBRXpWbHJxVTRIWkpYazd4SWt1NzVFNmJVTWNyZmM?oc=5",
+      "source": "Global News",
+      "publishedAt": "Mon, 28 Dec 2026 18:22:29 GMT"
     },
     {
       "category": "AI",
@@ -16,6 +16,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUHQzdmxpMUlBS0tScHZ4LW4xWWVoWXdyeHBYQkpSRDlOM0pFV2dQajlxbTlUUlFzSzVwNHAtMmVZYlNTMjlLR3YwRkYyWGlsbmt2Qlo1clNCR1U0VTM1aGJqdF9NanZvOER0TWJxYnVsSms5OUl1YWppeXI0eXVrcVVXc2x6UDRKMHdsSWwzcTg0R0loamlIdFhxSlg3UnduVmZnSG1kYzN1b3h4TjBxeGkyeWUtNzBBU1pR?oc=5",
       "source": "Fierce Pharma",
       "publishedAt": "Tue, 29 Dec 2026 13:00:00 GMT"
+    },
+    {
+      "category": "ANIMATION",
+      "className": "anim",
+      "title": "AWN Studio Jobs Roundup, December 28: 7 Animation and VFX Openings Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTNCUkV5TERZZ2tNZ0JlMjdDbUx6UldJTVRROHpyaWZzRHRGYko4aXBWRXAtd0lkS1hxWUUyX2JRWkQzNU83eXJNWktFUV83ZnhnTUtCaUFpYjJ6N2doTGhzZkI2U0h1aDVsNWZmNjJwVV9Fb3gwTFI4eEd0UW5UV0xvb3BrQUZabGluZVhSeDRiNmJESzBweEFGUlBXZjZs?oc=5",
+      "source": "Animation World Network",
+      "publishedAt": "Mon, 28 Dec 2026 14:43:34 GMT"
     },
     {
       "category": "GADGET",
@@ -28,10 +36,10 @@
     {
       "category": "CANADA",
       "className": "ca",
-      "title": "‘Avoid all travel’ to Cuba, Canada urges after U.S. strikes",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iSG80UTVWVUUtS01rVndmT1NBSEREUF9TTHk1aC1qOElkYWFQOTFrZ2ZmWFFoVVc1Q2VGSTBNVEdFYTd2VE5oM29GZnRBQUxDcE1uMkNKNDBFdmhsMXBDNW8weElpaHd0Rm5JNGFCY3lIZTlyWnZQaA?oc=5",
-      "source": "Global News",
-      "publishedAt": "Tue, 29 Dec 2026 15:50:06 GMT"
+      "title": "Ottawa cracks the whip on in-office attendance for federal public servants",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGo2OEpxVWpCZXg4VWphNm1KU0NKRHhQbG44ZXJKYXk4aF9lWW13NEJNc1JsQTI4SldlM1BCVmlqRUNyQ0MxVHBvZUM2UHhwb2ppRnpxekk3Ni1CUVFqejdnaDBWRHRnQTdFX213YmhEOThqb0VHb2hCVk1tNGhwM3J4dkxaSWlRcVNjRG1SNUVjd2s2?oc=5",
+      "source": "National Post",
+      "publishedAt": "Tue, 29 Dec 2026 22:26:20 GMT"
     }
   ]
 }
